@@ -24,9 +24,14 @@ def create_otp(body: OtpBody, db: Session = Depends(get_db)):
     if len(phone) < 6:
         return fail("Укажите телефон", 400)
 
+    # Фиксированный демо-код и demoCode в ответе — только в development.
+    # Иначе без SMS-провайдера любой мог бы войти в чужой аккаунт с кодом 123456.
+    demo = settings.environment == "development"
+    if not demo and not settings.sms_provider:
+        return fail("Вход по телефону пока недоступен", 503)
+
     db.execute(delete(OtpVerification).where(OtpVerification.phone == phone))
-    production = settings.environment == "production" and bool(settings.sms_provider)
-    code = str(randint(100000, 999999)) if production else "123456"
+    code = "123456" if demo else str(randint(100000, 999999))
     db.add(
         OtpVerification(
             id=new_id(),
@@ -37,6 +42,6 @@ def create_otp(body: OtpBody, db: Session = Depends(get_db)):
     )
     db.commit()
     payload = {"ok": True}
-    if code == "123456":
+    if demo:
         payload["demoCode"] = code
     return ok(payload)
