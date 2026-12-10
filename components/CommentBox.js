@@ -7,19 +7,31 @@ export default function CommentBox({ contextType, contextId, comments }) {
   const router = useRouter();
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
   async function submit(event) {
     event.preventDefault();
     if (!text.trim()) return;
     setLoading(true);
-    await fetch("/api/comments", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contextType, contextId, text }),
-    });
-    setText("");
-    setLoading(false);
-    router.refresh();
+    setError("");
+    try {
+      const response = await fetch("/api/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contextType, contextId, text }),
+      });
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        setError(data.error || "Не получилось сохранить, попробуйте ещё раз");
+        return;
+      }
+      setText("");
+      router.refresh();
+    } catch {
+      setError("Не получилось сохранить, попробуйте ещё раз");
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -37,6 +49,7 @@ export default function CommentBox({ contextType, contextId, comments }) {
         <button type="submit" disabled={loading} className="rounded-2xl bg-fill px-4 py-2.5 text-sm text-white">
           Сохранить заметку
         </button>
+        {error ? <p className="text-sm text-terra">{error}</p> : null}
       </form>
       <ul className="space-y-2">
         {comments.map((comment) => (
