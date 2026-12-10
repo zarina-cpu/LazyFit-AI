@@ -10,3 +10,9 @@ public/uploads/*
 !public/uploads/.gitkeep
 .DS_Store
 npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -9,11 +9,14 @@
     "lint": "next lint",
     "db:push": "prisma db push",
     "db:seed": "node prisma/seed.js",
+    "demos:sync": "node scripts/sync-demo-assets.mjs",
+    "demos:prompts": "node scripts/export-demo-prompts.mjs",
     "setup": "prisma generate && prisma db push && node prisma/seed.js",
     "postinstall": "prisma generate"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",
+    "@supabase/supabase-js": "^2.120.0",
     "lucide-react": "^0.460.0",
     "next": "^15.1.6",
     "next-auth": "5.0.0-beta.25",

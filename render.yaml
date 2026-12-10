@@ -1,0 +1,31 @@
+# Render Blueprint: FastAPI-бэкенд LazyFit AI
+services:
+  - type: web
+    name: lazyfit-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: ENVIRONMENT
+        value: production
+      - key: SQLALCHEMY_URL # Supabase session pooler (порт 5432), postgresql://...
+        sync: false
+      - key: AUTH_SECRET # тот же, что на Vercel
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_BUCKET
+        value: uploads
+      - key: MAX_UPLOAD_MB
+        value: "50"
+      - key: CORS_ORIGINS # https://<проект>.vercel.app
+        sync: false

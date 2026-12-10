@@ -108,3 +108,46 @@ button {
     padding-bottom: 2rem;
   }
 }
+
+.ex-person {
+  position: absolute;
+  inset: 0;
+}
+
+.ex-person-frame {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  object-position: center;
+  padding: 1.5rem;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.ex-person-frame-b {
+  animation: ex-person-swap 3.4s ease-in-out infinite;
+}
+
+@keyframes ex-person-swap {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  48%,
+  88% {
+    opacity: 1;
+  }
+  96%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ex-person-frame-b {
+    animation: none;
+    opacity: 0;
+  }
+}

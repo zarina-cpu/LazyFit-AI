@@ -1,0 +1,170 @@
+[
+  {
+    "motion": "sofa-bridge",
+    "slot": "a",
+    "prompt": "Upper back and shoulder blades on sofa seat, head supported, pelvis at sofa front edge, knees bent 90°, both feet flat on floor in front of sofa. Props: a modern light-gray fabric sofa. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: hips lowered, glutes near floor, feet still on floor. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "sofa-bridge-a.jpg"
+  },
+  {
+    "motion": "sofa-bridge",
+    "slot": "b",
+    "prompt": "Upper back and shoulder blades on sofa seat, head supported, pelvis at sofa front edge, knees bent 90°, both feet flat on floor in front of sofa. Props: a modern light-gray fabric sofa. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: hips lifted high in hip thrust, glutes squeezed; back still on sofa, feet unchanged on floor. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "sofa-bridge-b.jpg"
+  },
+  {
+    "motion": "squeeze",
+    "slot": "a",
+    "prompt": "Lying on back, knees bent, a beige throw pillow clearly visible between both knees; feet on floor or sofa as in home stretch. Props: a beige throw pillow squeezed between both knees. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: knees slightly apart, pillow lightly held between knees. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "squeeze-a.jpg"
+  },
+  {
+    "motion": "squeeze",
+    "slot": "b",
+    "prompt": "Lying on back, knees bent, a beige throw pillow clearly visible between both knees; feet on floor or sofa as in home stretch. Props: a beige throw pillow squeezed between both knees. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: knees squeezed together compressing the pillow; same pillow visible between knees. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "squeeze-b.jpg"
+  },
+  {
+    "motion": "plank",
+    "slot": "a",
+    "prompt": "Forearms and knees on soft area rug, straight line from crown to knees, toes relaxed, core engaged. Props: a soft area rug under knees and forearms. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: neutral plank on knees, flat back. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "plank-a.jpg"
+  },
+  {
+    "motion": "plank",
+    "slot": "b",
+    "prompt": "Forearms and knees on soft area rug, straight line from crown to knees, toes relaxed, core engaged. Props: a soft area rug under knees and forearms. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: same plank hold, shoulders still over elbows; tiny abdominal brace only. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "plank-b.jpg"
+  },
+  {
+    "motion": "deadbug",
+    "slot": "a",
+    "prompt": "Supine on floor mat, both knees above hips 90°, arms up; lower back pressed to mat. Props: exercise mat on floor. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: right arm back, left leg extended low parallel to floor. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "deadbug-a.jpg"
+  },
+  {
+    "motion": "deadbug",
+    "slot": "b",
+    "prompt": "Supine on floor mat, both knees above hips 90°, arms up; lower back pressed to mat. Props: exercise mat on floor. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: opposite arm and leg extended; lumbar still on mat. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "deadbug-b.jpg"
+  },
+  {
+    "motion": "catcow",
+    "slot": "a",
+    "prompt": "On all fours on rug beside sofa, hands under shoulders, knees under hips, side view. Props: sofa beside her, area rug. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: cow pose — belly dips, chest open, gaze forward. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "catcow-a.jpg"
+  },
+  {
+    "motion": "catcow",
+    "slot": "b",
+    "prompt": "On all fours on rug beside sofa, hands under shoulders, knees under hips, side view. Props: sofa beside her, area rug. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: cat pose — spine rounded up, head down; hands and knees same spot. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "catcow-b.jpg"
+  },
+  {
+    "motion": "pushup",
+    "slot": "a",
+    "prompt": "Hands on sofa armrest or seat edge, body diagonal straight line, toes on floor, elbows bending. Props: sofa used as incline push-up surface. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: elbows straight, chest away from sofa. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "pushup-a.jpg"
+  },
+  {
+    "motion": "pushup",
+    "slot": "b",
+    "prompt": "Hands on sofa armrest or seat edge, body diagonal straight line, toes on floor, elbows bending. Props: sofa used as incline push-up surface. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: elbows bent, chest closer to sofa edge; feet unchanged. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "pushup-b.jpg"
+  },
+  {
+    "motion": "curl",
+    "slot": "a",
+    "prompt": "Seated on sofa, two 0.5L water bottles in hands, elbows tucked to ribs, forearms curling. Props: two plastic water bottles clearly visible. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: arms extended down, bottles at thighs. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "curl-a.jpg"
+  },
+  {
+    "motion": "curl",
+    "slot": "b",
+    "prompt": "Seated on sofa, two 0.5L water bottles in hands, elbows tucked to ribs, forearms curling. Props: two plastic water bottles clearly visible. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: bottles near shoulders, elbows fixed at torso. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "curl-b.jpg"
+  },
+  {
+    "motion": "calf",
+    "slot": "a",
+    "prompt": "Standing facing white refrigerator, feet hip-width, one hand light touch on fridge for balance. Props: white kitchen refrigerator. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: heels down on floor, calves lengthened. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "calf-a.jpg"
+  },
+  {
+    "motion": "calf",
+    "slot": "b",
+    "prompt": "Standing facing white refrigerator, feet hip-width, one hand light touch on fridge for balance. Props: white kitchen refrigerator. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: raised on tiptoes, calves contracted; fridge and posture unchanged. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "calf-b.jpg"
+  },
+  {
+    "motion": "crunch",
+    "slot": "a",
+    "prompt": "Supine on mat, knees bent, feet on floor, chin slightly to chest, hands not pulling neck. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: shoulder blades on floor. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "crunch-a.jpg"
+  },
+  {
+    "motion": "crunch",
+    "slot": "b",
+    "prompt": "Supine on mat, knees bent, feet on floor, chin slightly to chest, hands not pulling neck. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: shoulder blades lifted off floor, small crunch; feet stay planted. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "crunch-b.jpg"
+  },
+  {
+    "motion": "neck",
+    "slot": "a",
+    "prompt": "Seated upright on sofa facing TV screen, relaxed shoulders, head tilting ear toward shoulder. Props: TV screen glow in background. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: head upright neutral. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "neck-a.jpg"
+  },
+  {
+    "motion": "neck",
+    "slot": "b",
+    "prompt": "Seated upright on sofa facing TV screen, relaxed shoulders, head tilting ear toward shoulder. Props: TV screen glow in background. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: ear toward right shoulder stretch; torso still seated square. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "neck-b.jpg"
+  },
+  {
+    "motion": "face",
+    "slot": "a",
+    "prompt": "Seated, wide smile, fingertips gently pressing corners of lips to add resistance.  fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: neutral relaxed face. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "face-a.jpg"
+  },
+  {
+    "motion": "face",
+    "slot": "b",
+    "prompt": "Seated, wide smile, fingertips gently pressing corners of lips to add resistance.  fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: broad smile with fingers lightly resisting lip corners. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "face-b.jpg"
+  },
+  {
+    "motion": "giraffe",
+    "slot": "a",
+    "prompt": "Seated tall, shoulders down, chin slightly in, crown reaching up toward ceiling.  fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: normal seated posture. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "giraffe-a.jpg"
+  },
+  {
+    "motion": "giraffe",
+    "slot": "b",
+    "prompt": "Seated tall, shoulders down, chin slightly in, crown reaching up toward ceiling.  fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: neck elongated upward like giraffe, chin slightly tucked. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "giraffe-b.jpg"
+  },
+  {
+    "motion": "bridge-one",
+    "slot": "a",
+    "prompt": "Supine on mat, ONE foot flat on floor knee bent; other leg bent with foot slightly off floor — not both feet bearing equally. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: hips down on mat. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "bridge-one-a.jpg"
+  },
+  {
+    "motion": "bridge-one",
+    "slot": "b",
+    "prompt": "Supine on mat, ONE foot flat on floor knee bent; other leg bent with foot slightly off floor — not both feet bearing equally. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: hips lifted one-leg bridge; lifted leg stays off floor, only one support foot on floor. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "bridge-one-b.jpg"
+  },
+  {
+    "motion": "breathe",
+    "slot": "a",
+    "prompt": "Supine on mat, one hand on belly, relaxed, diaphragmatic breathing. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. Start: exhale phase, belly hand lower. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "breathe-a.jpg"
+  },
+  {
+    "motion": "breathe",
+    "slot": "b",
+    "prompt": "Supine on mat, one hand on belly, relaxed, diaphragmatic breathing. Props: exercise mat. fixed side-view camera, medium full shot, no camera cuts, consistent framing. End: inhale phase, belly rises under hand; body position unchanged. Minimalist clean interior, warm beige and pastel peach wall, soft natural daylight, a woman in an olive green t-shirt, black leggings, and white socks, realistic photography",
+    "file": "breathe-b.jpg"
+  }
+]

@@ -1,12 +1,10 @@
 import { NextResponse } from "next/server";
 import { requireUser } from "@/lib/session";
-import { prisma } from "@/lib/prisma";
-import { generatePlan } from "@/lib/plan";
+import { proxyToFastApi } from "@/lib/fastapi";
 
-export async function POST() {
+export async function POST(request) {
   const { user, error, status } = await requireUser();
   if (!user) return NextResponse.json({ error }, { status });
-  const profile = await prisma.user.findUnique({ where: { id: user.id } });
-  const plan = await generatePlan(user.id, profile?.targetGoal || "MAINTAIN");
-  return NextResponse.json({ ok: true, planId: plan.id });
+  const result = await proxyToFastApi(request, "/api/ai/plan", { userId: user.id });
+  return NextResponse.json(result.data, { status: result.status });
 }

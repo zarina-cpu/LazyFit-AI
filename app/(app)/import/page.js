@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Link2, LoaderCircle, Sparkles, Upload } from "lucide-react";
+import { getSupabase } from "@/lib/supabaseClient";
 
 export default function ImportPage() {
   const router = useRouter();
@@ -12,6 +13,28 @@ export default function ImportPage() {
   const [result, setResult] = useState(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [stage, setStage] = useState("");
+
+  // Файл идёт из браузера прямо в Supabase Storage по подписанной ссылке,
+  // на бэкенд передаётся только публичный URL (тяжёлые файлы не проходят через Vercel и Render).
+  async function uploadDirect(selected) {
+    const signResponse = await fetch("/api/uploads/sign", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ filename: selected.name, contentType: selected.type, size: selected.size }),
+    });
+    const sign = await signResponse.json().catch(() => ({}));
+    if (signResponse.status === 501) return null; // Storage не настроен: локальный фолбэк
+    if (!signResponse.ok) throw new Error(sign.error || "Не удалось подготовить загрузку");
+
+    const supabase = getSupabase();
+    if (!supabase) return null;
+    const { error: uploadError } = await supabase.storage
+      .from(sign.bucket)
+      .uploadToSignedUrl(sign.path, sign.token, selected, { contentType: selected.type });
+    if (uploadError) throw new Error("Не удалось загрузить файл. Попробуйте ещё раз.");
+    return sign.publicUrl;
+  }
 
   async function submit(event) {
     event.preventDefault();
@@ -19,19 +42,36 @@ export default function ImportPage() {
     setError("");
     setResult(null);
 
-    const body = new FormData();
-    body.append("sourceUrl", sourceUrl);
-    body.append("text", text);
-    if (file) body.append("file", file);
+    try {
+      const body = new FormData();
+      body.append("sourceUrl", sourceUrl);
+      body.append("text", text);
+      if (file) {
+        setStage("Загружаю файл…");
+        const publicUrl = await uploadDirect(file);
+        if (publicUrl) {
+          body.append("mediaUrl", publicUrl);
+          body.append("mediaMime", file.type);
+          body.append("fileName", file.name);
+        } else {
+          body.append("file", file);
+        }
+      }
 
-    const response = await fetch("/api/ai/parse", { method: "POST", body });
-    const data = await response.json();
-    setLoading(false);
-    if (!response.ok) {
-      setError(data.error || "Не получилось разобрать контент");
-      return;
+      setStage("Разбираю…");
+      const response = await fetch("/api/ai/parse", { method: "POST", body });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        setError(data.error || "Не получилось разобрать контент");
+        return;
+      }
+      setResult(data.exercise);
+    } catch (caught) {
+      setError(caught.message || "Не получилось разобрать контент");
+    } finally {
+      setLoading(false);
+      setStage("");
     }
-    setResult(data.exercise);
   }
 
   return (
@@ -85,7 +125,7 @@ export default function ImportPage() {
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-fill py-3 font-medium text-white disabled:opacity-50"
         >
           {loading ? <LoaderCircle className="animate-spin" size={18} /> : <Sparkles size={18} />}
-          Разобрать и сохранить
+          {loading && stage ? stage : "Разобрать и сохранить"}
         </button>
         {error ? <p className="text-sm text-terra">{error}</p> : null}
       </form>
